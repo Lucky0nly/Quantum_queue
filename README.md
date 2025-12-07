@@ -31,4 +31,4 @@ npm run dev
 ## Requirements
 - Python 3.x
 - Node.js (v18+)
-- G++ (MinGW on Windows) for compiling C++ files in `core/`.
+- G++ (MinGW on Windows) for compiling C++ files in `core//`.
